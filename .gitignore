@@ -1,0 +1,13 @@
+task2_trailer_generator/
+run_task2.py
+enhance_trailer.py
+test_setup.py
+lotr.mp4
+uncharted.mp4
+screem.mp3
+womanscream.mp3
+OEL LAB (AI).pdf
+OEL_LAB_AI_Requirements.md
+outputs/
+__pycache__/
+*.pyc
